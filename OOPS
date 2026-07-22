@@ -1,0 +1,45 @@
+'''#access modifier
+class A:
+    def __init__(self,name,age,gender):#constructer
+        self.name=name
+        self.age=age
+        self.gender=gender
+    def display(self):
+        print(self.name)
+        print(self.age)
+        print(self.gender)
+a1=A("Sameer",20,"male")
+print(a1.display())
+a2=A("Kishore",21,"male")'''
+
+#abstraction
+from abc import ABC,abstractmethod
+class BankAccount(ABC):
+    def __init__(self,balance):
+        self._balane=balance
+    def deposit(self,amount):
+        self._balance+=amount
+    def withdraw(self,amount):
+        self._balance-=amount
+    def setBalance(self):
+        return self._balance
+    @abstractmethod
+    def interestcalc(self):
+        pass
+class SavingAccount(BankAccount):
+    def interestcalc(self):
+        return self._balance*0.05
+    
+
+#Inheritance
+class Animal:
+    print("Animal Sound")
+class Dog(Animal):
+    def sound(self):
+        print("woof")
+class Cat(Animal):
+    def sound(self):
+        print("Meow")
+
+
+
